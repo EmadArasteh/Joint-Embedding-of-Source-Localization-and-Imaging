@@ -1,0 +1,60 @@
+{
+  "subject": "sub-pd001",
+  "session": "ses-1",
+  "run_name": "sub-pd001_ses-1_run-2_task-mv_bold_corrected_smoothed_reg_2mm",
+  "mode": "full_dk",
+  "roi_summary_csv": "/scratch/earasteh/Source_Localization/results/bold_timeseries/sub-pd001/ses-1/sub-pd001_ses-1_run-2_task-mv_bold_corrected_smoothed_reg_2mm/roi_voxel_summary.csv",
+  "roi_count": 68,
+  "render_label_load_count": 68,
+  "selected_roi_count": 0,
+  "background_roi_count": 68,
+  "legend_entry_count": 34,
+  "hemisphere_counts": {
+    "lh": 34,
+    "rh": 34
+  },
+  "selected_hemisphere_counts": {
+    "lh": 0,
+    "rh": 0
+  },
+  "background_hemisphere_counts": {
+    "lh": 34,
+    "rh": 34
+  },
+  "render_role_counts": {
+    "full_dk": 68
+  },
+  "surface_type": "inflated",
+  "surface_representation": "FreeSurfer inflated cortical surface",
+  "static_views": [
+    "lateral",
+    "medial",
+    "superior",
+    "inferior"
+  ],
+  "gif_frame_count": 36,
+  "full_dk_background_used": true,
+  "selected_roi_overlay_used": false,
+  "output_dir": "/scratch/earasteh/Source_Localization/vizualize/sub-pd001_ses-1_run-2_task-mv_bold_corrected_smoothed_reg_2mm_surface_viz_full_dk",
+  "outputs": {
+    "screenshots_dir": "/scratch/earasteh/Source_Localization/vizualize/sub-pd001_ses-1_run-2_task-mv_bold_corrected_smoothed_reg_2mm_surface_viz_full_dk/screenshots",
+    "contact_sheet": "/scratch/earasteh/Source_Localization/vizualize/sub-pd001_ses-1_run-2_task-mv_bold_corrected_smoothed_reg_2mm_surface_viz_full_dk/contact_sheet.png",
+    "gif": "/scratch/earasteh/Source_Localization/vizualize/sub-pd001_ses-1_run-2_task-mv_bold_corrected_smoothed_reg_2mm_surface_viz_full_dk/gif/bihemisphere_rotation.gif",
+    "legend_csv": "/scratch/earasteh/Source_Localization/vizualize/sub-pd001_ses-1_run-2_task-mv_bold_corrected_smoothed_reg_2mm_surface_viz_full_dk/roi_color_legend.csv",
+    "legend_png": "/scratch/earasteh/Source_Localization/vizualize/sub-pd001_ses-1_run-2_task-mv_bold_corrected_smoothed_reg_2mm_surface_viz_full_dk/roi_legend.png",
+    "roi_names_txt": "/scratch/earasteh/Source_Localization/vizualize/sub-pd001_ses-1_run-2_task-mv_bold_corrected_smoothed_reg_2mm_surface_viz_full_dk/roi_names_sorted.txt",
+    "metadata_json": "/scratch/earasteh/Source_Localization/vizualize/sub-pd001_ses-1_run-2_task-mv_bold_corrected_smoothed_reg_2mm_surface_viz_full_dk/metadata.json",
+    "logs_dir": "/scratch/earasteh/Source_Localization/vizualize/sub-pd001_ses-1_run-2_task-mv_bold_corrected_smoothed_reg_2mm_surface_viz_full_dk/logs",
+    "generated_labels_dir": "/scratch/earasteh/Source_Localization/vizualize/sub-pd001_ses-1_run-2_task-mv_bold_corrected_smoothed_reg_2mm_surface_viz_full_dk/generated_labels",
+    "screenshots": {
+      "lh_lateral": "/scratch/earasteh/Source_Localization/vizualize/sub-pd001_ses-1_run-2_task-mv_bold_corrected_smoothed_reg_2mm_surface_viz_full_dk/screenshots/lh_lateral.png",
+      "lh_medial": "/scratch/earasteh/Source_Localization/vizualize/sub-pd001_ses-1_run-2_task-mv_bold_corrected_smoothed_reg_2mm_surface_viz_full_dk/screenshots/lh_medial.png",
+      "lh_superior": "/scratch/earasteh/Source_Localization/vizualize/sub-pd001_ses-1_run-2_task-mv_bold_corrected_smoothed_reg_2mm_surface_viz_full_dk/screenshots/lh_superior.png",
+      "lh_inferior": "/scratch/earasteh/Source_Localization/vizualize/sub-pd001_ses-1_run-2_task-mv_bold_corrected_smoothed_reg_2mm_surface_viz_full_dk/screenshots/lh_inferior.png",
+      "rh_lateral": "/scratch/earasteh/Source_Localization/vizualize/sub-pd001_ses-1_run-2_task-mv_bold_corrected_smoothed_reg_2mm_surface_viz_full_dk/screenshots/rh_lateral.png",
+      "rh_medial": "/scratch/earasteh/Source_Localization/vizualize/sub-pd001_ses-1_run-2_task-mv_bold_corrected_smoothed_reg_2mm_surface_viz_full_dk/screenshots/rh_medial.png",
+      "rh_superior": "/scratch/earasteh/Source_Localization/vizualize/sub-pd001_ses-1_run-2_task-mv_bold_corrected_smoothed_reg_2mm_surface_viz_full_dk/screenshots/rh_superior.png",
+      "rh_inferior": "/scratch/earasteh/Source_Localization/vizualize/sub-pd001_ses-1_run-2_task-mv_bold_corrected_smoothed_reg_2mm_surface_viz_full_dk/screenshots/rh_inferior.png"
+    }
+  }
+}

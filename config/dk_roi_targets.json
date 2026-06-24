@@ -1,0 +1,83 @@
+{
+  "project_root": "/scratch/earasteh/Source_Localization",
+  "atlas_name": "Desikan-Killiany cortical targets from EEG dipole-fit localization",
+  "atlas_source": "FreeSurfer aparc+aseg.mgz",
+  "rois": [
+    {
+      "roi_name": "lateralorbitofrontal L",
+      "freesurfer_label_name": "ctx-lh-lateralorbitofrontal"
+    },
+    {
+      "roi_name": "inferiortemporal L",
+      "freesurfer_label_name": "ctx-lh-inferiortemporal"
+    },
+    {
+      "roi_name": "frontalpole L",
+      "freesurfer_label_name": "ctx-lh-frontalpole"
+    },
+    {
+      "roi_name": "rostralmiddlefrontal R",
+      "freesurfer_label_name": "ctx-rh-rostralmiddlefrontal"
+    },
+    {
+      "roi_name": "superiorfrontal L",
+      "freesurfer_label_name": "ctx-lh-superiorfrontal"
+    },
+    {
+      "roi_name": "inferiortemporal R",
+      "freesurfer_label_name": "ctx-rh-inferiortemporal"
+    },
+    {
+      "roi_name": "inferiorparietal R",
+      "freesurfer_label_name": "ctx-rh-inferiorparietal"
+    },
+    {
+      "roi_name": "postcentral L",
+      "freesurfer_label_name": "ctx-lh-postcentral"
+    },
+    {
+      "roi_name": "superiorfrontal R",
+      "freesurfer_label_name": "ctx-rh-superiorfrontal"
+    },
+    {
+      "roi_name": "supramarginal R",
+      "freesurfer_label_name": "ctx-rh-supramarginal"
+    },
+    {
+      "roi_name": "lateraloccipital L",
+      "freesurfer_label_name": "ctx-lh-lateraloccipital"
+    },
+    {
+      "roi_name": "lateraloccipital R",
+      "freesurfer_label_name": "ctx-rh-lateraloccipital"
+    },
+    {
+      "roi_name": "middletemporal L",
+      "freesurfer_label_name": "ctx-lh-middletemporal"
+    },
+    {
+      "roi_name": "rostralmiddlefrontal L",
+      "freesurfer_label_name": "ctx-lh-rostralmiddlefrontal"
+    },
+    {
+      "roi_name": "supramarginal L",
+      "freesurfer_label_name": "ctx-lh-supramarginal"
+    },
+    {
+      "roi_name": "postcentral R",
+      "freesurfer_label_name": "ctx-rh-postcentral"
+    },
+    {
+      "roi_name": "superiorparietal R",
+      "freesurfer_label_name": "ctx-rh-superiorparietal"
+    },
+    {
+      "roi_name": "precentral L",
+      "freesurfer_label_name": "ctx-lh-precentral"
+    },
+    {
+      "roi_name": "superiorparietal L",
+      "freesurfer_label_name": "ctx-lh-superiorparietal"
+    }
+  ]
+}
